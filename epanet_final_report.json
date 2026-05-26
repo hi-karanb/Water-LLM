@@ -1,0 +1,94 @@
+{
+  "generated_at": "2026-02-03T11:35:02.107196",
+  "pipeline_config": {
+    "ml_model": "XGBoost",
+    "epanet_network": "sample_network.inp",
+    "safety_threshold_mg_L": 50.0,
+    "decay_factor": 0.85,
+    "source_node": "R1"
+  },
+  "model_results": [
+    {
+      "Model": "Random Forest",
+      "RMSE": 22.43,
+      "R2": 0.3807
+    },
+    {
+      "Model": "XGBoost",
+      "RMSE": 19.113,
+      "R2": 0.5503
+    }
+  ],
+  "pollution_results": [
+    {
+      "Node": "J1",
+      "Pollution_mgL": 64.55000305175781,
+      "Arrival_Time_Hours": 1,
+      "Risk_Score": 129.10000610351562,
+      "Risk_Category": "CRITICAL",
+      "Exceeds_Threshold": true
+    },
+    {
+      "Node": "J2",
+      "Pollution_mgL": 54.869998931884766,
+      "Arrival_Time_Hours": 2,
+      "Risk_Score": 109.69999694824219,
+      "Risk_Category": "CRITICAL",
+      "Exceeds_Threshold": true
+    },
+    {
+      "Node": "J3",
+      "Pollution_mgL": 46.63999938964844,
+      "Arrival_Time_Hours": 3,
+      "Risk_Score": 93.30000305175781,
+      "Risk_Category": "HIGH",
+      "Exceeds_Threshold": false
+    },
+    {
+      "Node": "J4",
+      "Pollution_mgL": 54.869998931884766,
+      "Arrival_Time_Hours": 2,
+      "Risk_Score": 109.69999694824219,
+      "Risk_Category": "CRITICAL",
+      "Exceeds_Threshold": true
+    },
+    {
+      "Node": "J5",
+      "Pollution_mgL": 46.63999938964844,
+      "Arrival_Time_Hours": 3,
+      "Risk_Score": 93.30000305175781,
+      "Risk_Category": "HIGH",
+      "Exceeds_Threshold": false
+    },
+    {
+      "Node": "J6",
+      "Pollution_mgL": 39.63999938964844,
+      "Arrival_Time_Hours": 4,
+      "Risk_Score": 79.30000305175781,
+      "Risk_Category": "HIGH",
+      "Exceeds_Threshold": false
+    },
+    {
+      "Node": "R1",
+      "Pollution_mgL": 75.94000244140625,
+      "Arrival_Time_Hours": 0,
+      "Risk_Score": 151.89999389648438,
+      "Risk_Category": "CRITICAL",
+      "Exceeds_Threshold": true
+    },
+    {
+      "Node": "T1",
+      "Pollution_mgL": 33.70000076293945,
+      "Arrival_Time_Hours": 5,
+      "Risk_Score": 67.4000015258789,
+      "Risk_Category": "MEDIUM",
+      "Exceeds_Threshold": false
+    }
+  ],
+  "risk_distribution": {
+    "CRITICAL": 4,
+    "HIGH": 3,
+    "MEDIUM": 1,
+    "LOW": 0
+  }
+}

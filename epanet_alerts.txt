@@ -1,0 +1,27 @@
+WATER DATA COPILOT + EPANET - ALERTS
+============================================================
+
+[CRITICAL] Node J1: 64.6 mg/L | Arrival: 1h | Score: 129
+   Action: IMMEDIATE ACTION! Shut down supply, activate treatment.
+
+[CRITICAL] Node J2: 54.9 mg/L | Arrival: 2h | Score: 110
+   Action: IMMEDIATE ACTION! Shut down supply, activate treatment.
+
+[HIGH] Node J3: 46.6 mg/L | Arrival: 3h | Score: 93
+   Action: Increase treatment capacity. Notify downstream users.
+
+[CRITICAL] Node J4: 54.9 mg/L | Arrival: 2h | Score: 110
+   Action: IMMEDIATE ACTION! Shut down supply, activate treatment.
+
+[HIGH] Node J5: 46.6 mg/L | Arrival: 3h | Score: 93
+   Action: Increase treatment capacity. Notify downstream users.
+
+[HIGH] Node J6: 39.6 mg/L | Arrival: 4h | Score: 79
+   Action: Increase treatment capacity. Notify downstream users.
+
+[CRITICAL] Node R1: 75.9 mg/L | Arrival: 0h | Score: 152
+   Action: IMMEDIATE ACTION! Shut down supply, activate treatment.
+
+[MEDIUM] Node T1: 33.7 mg/L | Arrival: 5h | Score: 67
+   Action: Monitor closely. Prepare treatment resources.
+

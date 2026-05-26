@@ -1,0 +1,139 @@
+WATER QUALITY MONITORING - STATION-BY-STATION ANALYSIS
+============================================================
+
+STATION: USGS-11174600
+----------------------------------------
+[CRITICAL] URGENT WARNING: Station USGS-11174600 is experiencing CRITICAL pollution levels.
+
+SITUATION SUMMARY:
+- Current sediment concentration averages 68.4 mg/L
+- Peak recorded level: 83.9 mg/L
+- Safe threshold: 50.0 mg/L
+- Risk Score: 136.8 (100 = threshold level)
+
+ANALYSIS:
+The sediment levels at this station are dangerously high. Average readings are 36.8% above the safety threshold. Over the monitoring period, 13 high-risk events were recorded.
+
+RECOMMENDED ACTION:
+IMMEDIATE ACTION REQUIRED! Activate emergency protocols.
+
+SPECIFIC STEPS:
+1. Immediately activate all available treatment facilities
+2. Alert downstream water authorities and communities
+3. Consider temporary water usage restrictions
+4. Deploy emergency monitoring teams
+5. Prepare public notification if levels persist
+
+STATION: USGS-11176145
+----------------------------------------
+[CRITICAL] URGENT WARNING: Station USGS-11176145 is experiencing CRITICAL pollution levels.
+
+SITUATION SUMMARY:
+- Current sediment concentration averages 58.1 mg/L
+- Peak recorded level: 71.3 mg/L
+- Safe threshold: 50.0 mg/L
+- Risk Score: 116.3 (100 = threshold level)
+
+ANALYSIS:
+The sediment levels at this station are dangerously high. Average readings are 16.3% above the safety threshold. Over the monitoring period, 13 high-risk events were recorded.
+
+RECOMMENDED ACTION:
+IMMEDIATE ACTION REQUIRED! Activate emergency protocols.
+
+SPECIFIC STEPS:
+1. Immediately activate all available treatment facilities
+2. Alert downstream water authorities and communities
+3. Consider temporary water usage restrictions
+4. Deploy emergency monitoring teams
+5. Prepare public notification if levels persist
+
+STATION: USGS-11176200
+----------------------------------------
+[CRITICAL] URGENT WARNING: Station USGS-11176200 is experiencing CRITICAL pollution levels.
+
+SITUATION SUMMARY:
+- Current sediment concentration averages 49.4 mg/L
+- Peak recorded level: 60.6 mg/L
+- Safe threshold: 50.0 mg/L
+- Risk Score: 98.8 (100 = threshold level)
+
+ANALYSIS:
+The sediment levels at this station are dangerously high. Readings are currently 1.2% below the safety threshold. Over the monitoring period, 13 high-risk events were recorded.
+
+RECOMMENDED ACTION:
+IMMEDIATE ACTION REQUIRED! Activate emergency protocols.
+
+SPECIFIC STEPS:
+1. Immediately activate all available treatment facilities
+2. Alert downstream water authorities and communities
+3. Consider temporary water usage restrictions
+4. Deploy emergency monitoring teams
+5. Prepare public notification if levels persist
+
+STATION: USGS-11176900
+----------------------------------------
+[CRITICAL] URGENT WARNING: Station USGS-11176900 is experiencing CRITICAL pollution levels.
+
+SITUATION SUMMARY:
+- Current sediment concentration averages 42.0 mg/L
+- Peak recorded level: 51.5 mg/L
+- Safe threshold: 50.0 mg/L
+- Risk Score: 84.0 (100 = threshold level)
+
+ANALYSIS:
+The sediment levels at this station are dangerously high. Readings are currently 16.0% below the safety threshold. Over the monitoring period, 13 high-risk events were recorded.
+
+RECOMMENDED ACTION:
+IMMEDIATE ACTION REQUIRED! Activate emergency protocols.
+
+SPECIFIC STEPS:
+1. Immediately activate all available treatment facilities
+2. Alert downstream water authorities and communities
+3. Consider temporary water usage restrictions
+4. Deploy emergency monitoring teams
+5. Prepare public notification if levels persist
+
+STATION: USGS-11179000
+----------------------------------------
+[HIGH] ALERT: Station USGS-11179000 has HIGH pollution levels.
+
+SITUATION SUMMARY:
+- Current sediment concentration averages 35.7 mg/L
+- Peak recorded level: 43.8 mg/L
+- Safe threshold: 50.0 mg/L
+- Risk Score: 71.4 (100 = threshold level)
+
+ANALYSIS:
+The sediment levels at this station are significantly elevated. Readings are currently 28.6% below the safety threshold. Over the monitoring period, 12 high-risk events were recorded.
+
+RECOMMENDED ACTION:
+Prepare treatment facilities. Issue preliminary warnings.
+
+SPECIFIC STEPS:
+1. Increase monitoring frequency to every 2 hours
+2. Prepare treatment facilities for potential activation
+3. Notify downstream stations of elevated levels
+4. Review and update emergency response plans
+
+STATION: USGS-11181040
+----------------------------------------
+[HIGH] ALERT: Station USGS-11181040 has HIGH pollution levels.
+
+SITUATION SUMMARY:
+- Current sediment concentration averages 30.3 mg/L
+- Peak recorded level: 37.2 mg/L
+- Safe threshold: 50.0 mg/L
+- Risk Score: 60.7 (100 = threshold level)
+
+ANALYSIS:
+The sediment levels at this station are significantly elevated. Readings are currently 39.3% below the safety threshold. Over the monitoring period, 7 high-risk events were recorded.
+
+RECOMMENDED ACTION:
+Prepare treatment facilities. Issue preliminary warnings.
+
+SPECIFIC STEPS:
+1. Increase monitoring frequency to every 2 hours
+2. Prepare treatment facilities for potential activation
+3. Notify downstream stations of elevated levels
+4. Review and update emergency response plans
+

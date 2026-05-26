@@ -1,0 +1,82 @@
+{
+  "nodes": [
+    {
+      "id": "USGS-11174600",
+      "name": "USGS-11174600",
+      "position": 0,
+      "type": "main_river"
+    },
+    {
+      "id": "USGS-11176145",
+      "name": "USGS-11176145",
+      "position": 1,
+      "type": "main_river"
+    },
+    {
+      "id": "USGS-11176200",
+      "name": "USGS-11176200",
+      "position": 2,
+      "type": "main_river"
+    },
+    {
+      "id": "USGS-11176900",
+      "name": "USGS-11176900",
+      "position": 3,
+      "type": "main_river"
+    },
+    {
+      "id": "USGS-11179000",
+      "name": "USGS-11179000",
+      "position": 4,
+      "type": "tributary"
+    },
+    {
+      "id": "USGS-11181040",
+      "name": "USGS-11181040",
+      "position": 5,
+      "type": "tributary"
+    }
+  ],
+  "edges": [
+    {
+      "source": "USGS-11174600",
+      "target": "USGS-11176145",
+      "type": "main_flow",
+      "decay_factor": 0.85,
+      "time_lag_hours": 2
+    },
+    {
+      "source": "USGS-11176145",
+      "target": "USGS-11176200",
+      "type": "main_flow",
+      "decay_factor": 0.85,
+      "time_lag_hours": 3
+    },
+    {
+      "source": "USGS-11176200",
+      "target": "USGS-11176900",
+      "type": "main_flow",
+      "decay_factor": 0.85,
+      "time_lag_hours": 4
+    },
+    {
+      "source": "USGS-11176900",
+      "target": "USGS-11179000",
+      "type": "main_flow",
+      "decay_factor": 0.85,
+      "time_lag_hours": 5
+    },
+    {
+      "source": "USGS-11179000",
+      "target": "USGS-11181040",
+      "type": "main_flow",
+      "decay_factor": 0.85,
+      "time_lag_hours": 6
+    }
+  ],
+  "metadata": {
+    "description": "River network DAG for pollution spread analysis",
+    "created_from": "water_quality_clean.csv",
+    "flow_direction": "upstream_to_downstream"
+  }
+}

@@ -1,0 +1,85 @@
+{
+  "generated_at": "2026-02-03T11:03:20.195568",
+  "pipeline_info": {
+    "ml_model": "XGBoost",
+    "safety_threshold_mg_L": 50.0,
+    "decay_factor": 0.85,
+    "time_lag_hours": 2
+  },
+  "model_results": [
+    {
+      "Model": "Random Forest",
+      "RMSE": 22.43,
+      "MAE": 15.902,
+      "R2": 0.3807
+    },
+    {
+      "Model": "XGBoost",
+      "RMSE": 19.113,
+      "MAE": 14.366,
+      "R2": 0.5503
+    }
+  ],
+  "station_summary": [
+    {
+      "Station": "USGS-11174600",
+      "Avg_Risk_Score": 151.88,
+      "Max_Risk_Score": 531.0,
+      "Avg_Pollution": 75.94000244140625,
+      "Max_Pollution": 265.5,
+      "Exceedance_Count": 61,
+      "Final_Category": "CRITICAL"
+    },
+    {
+      "Station": "USGS-11176145",
+      "Avg_Risk_Score": 129.1,
+      "Max_Risk_Score": 451.36,
+      "Avg_Pollution": 64.55000305175781,
+      "Max_Pollution": 225.67999267578125,
+      "Exceedance_Count": 56,
+      "Final_Category": "CRITICAL"
+    },
+    {
+      "Station": "USGS-11176200",
+      "Avg_Risk_Score": 109.74,
+      "Max_Risk_Score": 383.64,
+      "Avg_Pollution": 54.869998931884766,
+      "Max_Pollution": 191.82000732421875,
+      "Exceedance_Count": 49,
+      "Final_Category": "CRITICAL"
+    },
+    {
+      "Station": "USGS-11176900",
+      "Avg_Risk_Score": 93.28,
+      "Max_Risk_Score": 326.1,
+      "Avg_Pollution": 46.63999938964844,
+      "Max_Pollution": 163.0500030517578,
+      "Exceedance_Count": 43,
+      "Final_Category": "HIGH"
+    },
+    {
+      "Station": "USGS-11179000",
+      "Avg_Risk_Score": 79.28,
+      "Max_Risk_Score": 277.18,
+      "Avg_Pollution": 39.63999938964844,
+      "Max_Pollution": 138.58999633789062,
+      "Exceedance_Count": 21,
+      "Final_Category": "HIGH"
+    },
+    {
+      "Station": "USGS-11181040",
+      "Avg_Risk_Score": 67.39,
+      "Max_Risk_Score": 235.6,
+      "Avg_Pollution": 33.70000076293945,
+      "Max_Pollution": 117.80000305175781,
+      "Exceedance_Count": 2,
+      "Final_Category": "MEDIUM"
+    }
+  ],
+  "risk_distribution": {
+    "CRITICAL": 3,
+    "HIGH": 2,
+    "MEDIUM": 1,
+    "LOW": 0
+  }
+}

@@ -1,0 +1,140 @@
+[
+  {
+    "station_id": "USGS-11174600",
+    "risk_assessment": {
+      "average_score": 136.8,
+      "max_score": 167.8,
+      "category": "CRITICAL",
+      "color_code": "#E74C3C"
+    },
+    "pollution_data": {
+      "average_mg_L": 68.39,
+      "max_mg_L": 83.9,
+      "safety_threshold_mg_L": 50.0
+    },
+    "timing": {
+      "arrival_hours": 0.0,
+      "critical_days": 13,
+      "high_risk_days": 0
+    },
+    "action": {
+      "recommendation": "IMMEDIATE ACTION REQUIRED! Activate emergency protocols.",
+      "urgency": "IMMEDIATE"
+    }
+  },
+  {
+    "station_id": "USGS-11176145",
+    "risk_assessment": {
+      "average_score": 116.3,
+      "max_score": 142.6,
+      "category": "CRITICAL",
+      "color_code": "#E74C3C"
+    },
+    "pollution_data": {
+      "average_mg_L": 58.13,
+      "max_mg_L": 71.31,
+      "safety_threshold_mg_L": 50.0
+    },
+    "timing": {
+      "arrival_hours": 2.0,
+      "critical_days": 13,
+      "high_risk_days": 0
+    },
+    "action": {
+      "recommendation": "IMMEDIATE ACTION REQUIRED! Activate emergency protocols.",
+      "urgency": "IMMEDIATE"
+    }
+  },
+  {
+    "station_id": "USGS-11176200",
+    "risk_assessment": {
+      "average_score": 98.8,
+      "max_score": 121.2,
+      "category": "CRITICAL",
+      "color_code": "#E74C3C"
+    },
+    "pollution_data": {
+      "average_mg_L": 49.41,
+      "max_mg_L": 60.62,
+      "safety_threshold_mg_L": 50.0
+    },
+    "timing": {
+      "arrival_hours": 5.0,
+      "critical_days": 12,
+      "high_risk_days": 1
+    },
+    "action": {
+      "recommendation": "IMMEDIATE ACTION REQUIRED! Activate emergency protocols.",
+      "urgency": "IMMEDIATE"
+    }
+  },
+  {
+    "station_id": "USGS-11176900",
+    "risk_assessment": {
+      "average_score": 84.0,
+      "max_score": 103.0,
+      "category": "CRITICAL",
+      "color_code": "#E74C3C"
+    },
+    "pollution_data": {
+      "average_mg_L": 42.0,
+      "max_mg_L": 51.52,
+      "safety_threshold_mg_L": 50.0
+    },
+    "timing": {
+      "arrival_hours": 9.0,
+      "critical_days": 8,
+      "high_risk_days": 5
+    },
+    "action": {
+      "recommendation": "IMMEDIATE ACTION REQUIRED! Activate emergency protocols.",
+      "urgency": "IMMEDIATE"
+    }
+  },
+  {
+    "station_id": "USGS-11179000",
+    "risk_assessment": {
+      "average_score": 71.4,
+      "max_score": 87.6,
+      "category": "HIGH",
+      "color_code": "#E67E22"
+    },
+    "pollution_data": {
+      "average_mg_L": 35.7,
+      "max_mg_L": 43.8,
+      "safety_threshold_mg_L": 50.0
+    },
+    "timing": {
+      "arrival_hours": 14.0,
+      "critical_days": 1,
+      "high_risk_days": 11
+    },
+    "action": {
+      "recommendation": "Prepare treatment facilities. Issue preliminary warnings.",
+      "urgency": "HIGH"
+    }
+  },
+  {
+    "station_id": "USGS-11181040",
+    "risk_assessment": {
+      "average_score": 60.7,
+      "max_score": 74.5,
+      "category": "HIGH",
+      "color_code": "#E67E22"
+    },
+    "pollution_data": {
+      "average_mg_L": 30.34,
+      "max_mg_L": 37.23,
+      "safety_threshold_mg_L": 50.0
+    },
+    "timing": {
+      "arrival_hours": 20.0,
+      "critical_days": 0,
+      "high_risk_days": 7
+    },
+    "action": {
+      "recommendation": "Prepare treatment facilities. Issue preliminary warnings.",
+      "urgency": "HIGH"
+    }
+  }
+]

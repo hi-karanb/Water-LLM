@@ -1,0 +1,48 @@
+WATER QUALITY RISK ALERTS
+============================================================
+Generated: 2026-02-02 22:04:49
+Safety Threshold: 50.0 mg/L
+============================================================
+
+
+[CRITICAL] ALERT: USGS-11174600
+   Risk Level: CRITICAL (Score: 136.8)
+   Pollution: 68.39 mg/L (Max: 83.9 mg/L)
+   Critical Days: 13 | High-Risk Days: 0
+   Action: IMMEDIATE ACTION REQUIRED! Activate emergency protocols.
+
+
+[CRITICAL] ALERT: USGS-11176145
+   Risk Level: CRITICAL (Score: 116.3)
+   Pollution: 58.13 mg/L (Max: 71.31 mg/L)
+   Critical Days: 13 | High-Risk Days: 0
+   Action: IMMEDIATE ACTION REQUIRED! Activate emergency protocols.
+
+
+[CRITICAL] ALERT: USGS-11176200
+   Risk Level: CRITICAL (Score: 98.8)
+   Pollution: 49.41 mg/L (Max: 60.62 mg/L)
+   Critical Days: 12 | High-Risk Days: 1
+   Action: IMMEDIATE ACTION REQUIRED! Activate emergency protocols.
+
+
+[CRITICAL] ALERT: USGS-11176900
+   Risk Level: CRITICAL (Score: 84.0)
+   Pollution: 42.0 mg/L (Max: 51.52 mg/L)
+   Critical Days: 8 | High-Risk Days: 5
+   Action: IMMEDIATE ACTION REQUIRED! Activate emergency protocols.
+
+
+[HIGH] ALERT: USGS-11179000
+   Risk Level: HIGH (Score: 71.4)
+   Pollution: 35.7 mg/L (Max: 43.8 mg/L)
+   Critical Days: 1 | High-Risk Days: 11
+   Action: Prepare treatment facilities. Issue preliminary warnings.
+
+
+[HIGH] ALERT: USGS-11181040
+   Risk Level: HIGH (Score: 60.7)
+   Pollution: 30.34 mg/L (Max: 37.23 mg/L)
+   Critical Days: 0 | High-Risk Days: 7
+   Action: Prepare treatment facilities. Issue preliminary warnings.
+

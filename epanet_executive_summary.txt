@@ -1,0 +1,29 @@
+
+================================================================================
+        WATER DATA COPILOT + EPANET - EXECUTIVE SUMMARY
+================================================================================
+
+Report Generated: 2026-02-03 11:34:57
+
+SYSTEM CONFIGURATION:
+  - ML Model: XGBoost
+  - EPANET Network: sample_network.inp
+  - Safety Threshold: 50.0 mg/L
+  - Decay Factor: 0.85
+
+NETWORK STATUS:
+  - Total Nodes: 8
+  - CRITICAL: 4 nodes
+  - HIGH: 3 nodes
+  - MEDIUM: 1 nodes
+  - LOW: 0 nodes
+
+POLLUTION SOURCE:
+  - Source Node: R1
+  - Initial Pollution: 75.94 mg/L (ML Predicted)
+
+MODEL PERFORMANCE:
+  - Random Forest: RMSE=22.43, R2=0.3807
+  - XGBoost: RMSE=19.113, R2=0.5503
+
+================================================================================

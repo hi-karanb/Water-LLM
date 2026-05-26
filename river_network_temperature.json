@@ -1,0 +1,117 @@
+{
+  "nodes": [
+    {
+      "id": "USGS-11174600",
+      "name": "USGS-11174600",
+      "position": 0,
+      "type": "river_station",
+      "avg_temperature": 14.905882352941175
+    },
+    {
+      "id": "USGS-11176145",
+      "name": "USGS-11176145",
+      "position": 1,
+      "type": "river_station",
+      "avg_temperature": 15.966666666666669
+    },
+    {
+      "id": "USGS-11176200",
+      "name": "USGS-11176200",
+      "position": 2,
+      "type": "river_station",
+      "avg_temperature": 15.857142857142858
+    },
+    {
+      "id": "USGS-11176900",
+      "name": "USGS-11176900",
+      "position": 3,
+      "type": "river_station",
+      "avg_temperature": 10.700000000000001
+    },
+    {
+      "id": "USGS-11179000",
+      "name": "USGS-11179000",
+      "position": 4,
+      "type": "river_station",
+      "avg_temperature": 10.399999999999999
+    },
+    {
+      "id": "USGS-11181040",
+      "name": "USGS-11181040",
+      "position": 5,
+      "type": "river_station",
+      "avg_temperature": 14.31428571428571
+    },
+    {
+      "id": "USGS-373200122010001",
+      "name": "USGS-373200122010001",
+      "position": 6,
+      "type": "river_station",
+      "avg_temperature": 18.0
+    },
+    {
+      "id": "USGS-373700122050001",
+      "name": "USGS-373700122050001",
+      "position": 7,
+      "type": "river_station",
+      "avg_temperature": 22.5
+    }
+  ],
+  "edges": [
+    {
+      "source": "USGS-11174600",
+      "target": "USGS-11176145",
+      "type": "river_flow",
+      "decay_factor": 0.9,
+      "time_lag_hours": 2
+    },
+    {
+      "source": "USGS-11176145",
+      "target": "USGS-11176200",
+      "type": "river_flow",
+      "decay_factor": 0.9,
+      "time_lag_hours": 3
+    },
+    {
+      "source": "USGS-11176200",
+      "target": "USGS-11176900",
+      "type": "river_flow",
+      "decay_factor": 0.9,
+      "time_lag_hours": 4
+    },
+    {
+      "source": "USGS-11176900",
+      "target": "USGS-11179000",
+      "type": "river_flow",
+      "decay_factor": 0.9,
+      "time_lag_hours": 5
+    },
+    {
+      "source": "USGS-11179000",
+      "target": "USGS-11181040",
+      "type": "river_flow",
+      "decay_factor": 0.9,
+      "time_lag_hours": 6
+    },
+    {
+      "source": "USGS-11181040",
+      "target": "USGS-373200122010001",
+      "type": "river_flow",
+      "decay_factor": 0.9,
+      "time_lag_hours": 7
+    },
+    {
+      "source": "USGS-373200122010001",
+      "target": "USGS-373700122050001",
+      "type": "river_flow",
+      "decay_factor": 0.9,
+      "time_lag_hours": 8
+    }
+  ],
+  "metadata": {
+    "description": "River network for temperature monitoring stations",
+    "source_data": "temperature_clean.csv",
+    "flow_direction": "upstream_to_downstream",
+    "station_type": "USGS"
+  }
+}

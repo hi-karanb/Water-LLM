@@ -1,0 +1,103 @@
+{
+  "nodes": [
+    {
+      "id": "NALMS-F234279",
+      "name": "NALMS-F234279",
+      "position": 0,
+      "type": "lake_station",
+      "avg_temperature": 21.75
+    },
+    {
+      "id": "NALMS-F254866",
+      "name": "NALMS-F254866",
+      "position": 1,
+      "type": "lake_station",
+      "avg_temperature": 24.066666666666663
+    },
+    {
+      "id": "NALMS-F2124549",
+      "name": "NALMS-F2124549",
+      "position": 2,
+      "type": "lake_station",
+      "avg_temperature": 21.4
+    },
+    {
+      "id": "NALMS-F222487",
+      "name": "NALMS-F222487",
+      "position": 3,
+      "type": "lake_station",
+      "avg_temperature": 22.5
+    },
+    {
+      "id": "NALMS-F220870",
+      "name": "NALMS-F220870",
+      "position": 4,
+      "type": "lake_station",
+      "avg_temperature": 23.5
+    },
+    {
+      "id": "NALMS-F236093",
+      "name": "NALMS-F236093",
+      "position": 5,
+      "type": "lake_station",
+      "avg_temperature": 24.32
+    },
+    {
+      "id": "NALMS-F2761818",
+      "name": "NALMS-F2761818",
+      "position": 6,
+      "type": "lake_station",
+      "avg_temperature": 24.95
+    }
+  ],
+  "edges": [
+    {
+      "source": "NALMS-F234279",
+      "target": "NALMS-F254866",
+      "type": "lake_connection",
+      "decay_factor": 0.95,
+      "time_lag_hours": 1
+    },
+    {
+      "source": "NALMS-F254866",
+      "target": "NALMS-F2124549",
+      "type": "lake_connection",
+      "decay_factor": 0.95,
+      "time_lag_hours": 1
+    },
+    {
+      "source": "NALMS-F2124549",
+      "target": "NALMS-F222487",
+      "type": "lake_connection",
+      "decay_factor": 0.95,
+      "time_lag_hours": 1
+    },
+    {
+      "source": "NALMS-F222487",
+      "target": "NALMS-F220870",
+      "type": "lake_connection",
+      "decay_factor": 0.95,
+      "time_lag_hours": 1
+    },
+    {
+      "source": "NALMS-F220870",
+      "target": "NALMS-F236093",
+      "type": "lake_connection",
+      "decay_factor": 0.95,
+      "time_lag_hours": 1
+    },
+    {
+      "source": "NALMS-F236093",
+      "target": "NALMS-F2761818",
+      "type": "lake_connection",
+      "decay_factor": 0.95,
+      "time_lag_hours": 1
+    }
+  ],
+  "metadata": {
+    "description": "Lake network for temperature monitoring stations",
+    "source_data": "temperature_clean.csv",
+    "flow_direction": "bidirectional",
+    "station_type": "NALMS"
+  }
+}

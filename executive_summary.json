@@ -1,0 +1,31 @@
+{
+  "report_date": "2026-02-02 22:04:49",
+  "analysis_period": {
+    "total_records": 78,
+    "stations_analyzed": 6
+  },
+  "risk_overview": {
+    "critical_count": 47,
+    "high_count": 24,
+    "medium_count": 7,
+    "low_count": 0
+  },
+  "highest_risk_stations": [
+    {
+      "Station": "USGS-11174600",
+      "Average_Risk_Score": 136.8,
+      "Overall_Risk_Category": "CRITICAL"
+    },
+    {
+      "Station": "USGS-11176145",
+      "Average_Risk_Score": 116.3,
+      "Overall_Risk_Category": "CRITICAL"
+    },
+    {
+      "Station": "USGS-11176200",
+      "Average_Risk_Score": 98.8,
+      "Overall_Risk_Category": "CRITICAL"
+    }
+  ],
+  "threshold_used": 50.0
+}

@@ -1,0 +1,27 @@
+WATER QUALITY COPILOT - STATION ALERTS
+============================================================
+
+[CRITICAL] URGENT: USGS-11174600
+Risk Score: 151.9/100 | Avg: 75.9 mg/L | Max: 265.5 mg/L
+Action: IMMEDIATE ACTION REQUIRED! Activate emergency protocols.
+
+[CRITICAL] URGENT: USGS-11176145
+Risk Score: 129.1/100 | Avg: 64.6 mg/L | Max: 225.7 mg/L
+Action: IMMEDIATE ACTION REQUIRED! Activate emergency protocols.
+
+[CRITICAL] URGENT: USGS-11176200
+Risk Score: 109.7/100 | Avg: 54.9 mg/L | Max: 191.8 mg/L
+Action: IMMEDIATE ACTION REQUIRED! Activate emergency protocols.
+
+[HIGH] ALERT: USGS-11176900
+Risk Score: 93.3/100 | Avg: 46.6 mg/L | Max: 163.1 mg/L
+Action: Prepare treatment facilities. Increase monitoring.
+
+[HIGH] ALERT: USGS-11179000
+Risk Score: 79.3/100 | Avg: 39.6 mg/L | Max: 138.6 mg/L
+Action: Prepare treatment facilities. Increase monitoring.
+
+[MEDIUM] NOTICE: USGS-11181040
+Risk Score: 67.4/100 | Avg: 33.7 mg/L | Max: 117.8 mg/L
+Action: Continue monitoring. Prepare contingency plans.
+

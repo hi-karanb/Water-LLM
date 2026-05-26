@@ -1,0 +1,9 @@
+Node,Pollution_mgL,Arrival_Time_Hours,Risk_Score,Risk_Category,Exceeds_Threshold
+J1,64.55,1,129.1,CRITICAL,True
+J2,54.87,2,109.7,CRITICAL,True
+J3,46.64,3,93.3,HIGH,False
+J4,54.87,2,109.7,CRITICAL,True
+J5,46.64,3,93.3,HIGH,False
+J6,39.64,4,79.3,HIGH,False
+R1,75.94,0,151.9,CRITICAL,True
+T1,33.7,5,67.4,MEDIUM,False

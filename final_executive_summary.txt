@@ -1,0 +1,20 @@
+================================================================================
+              WATER QUALITY COPILOT - EXECUTIVE SUMMARY
+================================================================================
+
+Report Generated: 2026-02-03 11:02:53
+ML Model Used: XGBoost
+Safety Threshold: 50.0 mg/L
+
+NETWORK STATUS:
+  Total Stations: 6
+  CRITICAL: 3 stations
+  HIGH: 2 stations
+  MEDIUM: 1 stations
+  LOW: 0 stations
+
+MODEL PERFORMANCE:
+  Random Forest: RMSE=22.43, MAE=15.902, R2=0.3807
+  XGBoost: RMSE=19.113, MAE=14.366, R2=0.5503
+
+================================================================================
